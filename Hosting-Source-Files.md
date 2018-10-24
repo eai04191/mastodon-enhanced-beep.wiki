@@ -1,9 +1,35 @@
 As you can see from the Enhanced Beep setting screen, you need a direct URL of the audio file to use it.
-Unfortunately, Mastodon cannot upload mp3 or Ogg, so you need to upload it to another service.
+Unfortunately, Mastodon cannot upload `mp3` or `Ogg`, so you need to convert files before upload.
 
-I recommended hosting with [Cloudup](#way-of-the-get-direct-link-from-cloudup).
+## Way of the Convert mp3 files to mp4
 
+I am sorry, but the way to introduce here is difficult for those who are not familiar with computer science. I do not understand how to make it easy.
 
+Use FFmpeg. Please install it in your environment and make the `ffmpeg` command usable.
+
+Then just execute the command below.
+
+```
+ffmpeg -i cover.png -i sound.mp3  -loop 1 -r 1 -vcodec libx264 -acodec aac -strict experimental -ab 320k -ac 2 -ar 48000 -pix_fmt yuv420p  -shortest output.mp4
+```
+
+After creating mp4, upload it to Mastodon. It is the same procedure as uploading a normal image.
+
+If there is no particular reason, it would be better to direct the disclosure range.
+
+After uploading, to get the URL.
+
+Right-click on the video in Mastodon and select "Copy video address".
+Now, your clipboard should have the URL of the video.
+
+![Enter Source URL to Enhanced Beep](https://i.imgur.com/ibtgIr4.png)
+
+All you have to do is enter the Enhanced Beep settings!
+Press the Test button and it will be successful if there is a sound.
+
+Instead of naming files, you can write notes. This note is not mandatory and does not affect notifications.
+
+<!--
 ## Way of the Get Direct Link from Cloudup
 
 [![Cloudup logo](https://s1.cldup.com/logo/cloudup-salmon-logo.png)](https://cloudup.com/)
@@ -24,6 +50,7 @@ Click on the link to obtain the URL of the direct link.
 All you have to do is enter the Enhanced Beep settings!
 
 Instead of naming files, you can write notes. This note is not mandatory and does not affect notifications.
+-->
 
 <!--
 ## Way of the Get Direct Link from Google Drive
