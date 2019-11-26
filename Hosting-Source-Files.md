@@ -37,7 +37,7 @@ When the file becomes available, click on `MORE` in the upper right.
 It comes out balloon that says Direct URL.
 Click on the link to obtain the URL of the direct link.
 
-![Enter Source URL to Enhanced Beep](https://i.imgur.com/9AkqsKK.png)
+![Enter Source URL to Enhanced Beep](https://i.imgur.com/1FBaFnF.png)
 
 All you have to do is enter the Enhanced Beep settings!
 
